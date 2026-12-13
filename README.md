@@ -32,12 +32,12 @@ reusable hardware using Verilog and SystemVerilog.
 
 | No. | Project | Description | Status |
 |---|---|---|---|
-| 01 | UART Controller | Serial communication | Not Started |
-| 02 | FIFO Buffer | Memory architecture | Not Started |
-| 03 | VGA Controller | Video generation | Not Started |
-| 04 | RISC-V Processor | Processor architecture | Not Started |
-| 05 | DSP Accelerator | Digital signal processing | Not Started |
-| 06 | Neural Network Accelerator | AI hardware acceleration | Not Started |
+| 01 | UART Controller | Serial communication | Planned |
+| 02 | FIFO Buffer | Memory architecture | Planned |
+| 03 | VGA Controller | Video generation | Planned |
+| 04 | RISC-V Processor | Processor architecture | Planned |
+| 05 | DSP Accelerator | Digital signal processing | Planned |
+| 06 | Neural Network Accelerator | AI hardware acceleration | Planned |
 
 ### Project Documentation
 
