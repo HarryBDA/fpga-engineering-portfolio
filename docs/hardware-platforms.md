@@ -388,7 +388,6 @@ Examples:
 
 ## 8. References
 
-Links to each platform's documentation:
 - icebreaker-fpga (no date) icebreaker, Codeberg.org. Available at: https://codeberg.org/icebreaker-fpga/icebreaker (Accessed: 13 December 2026).
 - Basys 3 Reference Manual - Digilent Reference (no date). Available at: https://digilent.com/reference/programmable-logic/basys-3/reference-manual (Accessed: 13 December 2026).
 - Technologies, T. (no date) Terasic - DE Boards - MAX - DE10-Lite Development and Education Board. Available at: https://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&CategoryNo=234&No=1021&PartNo=4#contents (Accessed: 13 December 2026).
