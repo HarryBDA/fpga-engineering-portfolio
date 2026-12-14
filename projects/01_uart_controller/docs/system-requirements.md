@@ -33,7 +33,8 @@
 
 ## Error Handling Requirements
 - The receiver shall assert a framing error flag (rx_frame_err) if the sampled stop bit is logic 0 instead of logic 1.
-- The receiver shall assert an overrun error flag (rx_overrun_err) if a new byte completes reception before the previous byte is acknowledged or read (if buffering is used).
+- The receiver shall assert an overrun error flag (rx_overrun_err) if a new byte completes reception before the previous byte is acknowledged or read.
+- The receiver shall not allow a new byte to be received if the previous byte has not been acknowledged or read.
 
 ## Host Interface Requirements
 - The module shall expose simple valid and busy signals for integration with other modules.
