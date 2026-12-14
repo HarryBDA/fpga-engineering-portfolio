@@ -55,6 +55,7 @@ and implementation reports.
 ### FPGA Development
 - AMD/Xilinx Vivado
 - Intel Quartus
+- Apio
 
 ### Simulation and Verification
 - Questa / ModelSim
