@@ -25,6 +25,18 @@ This modular structure separates the UART receiver and transmitter functionaliti
 
 ---
 
+### Parameterisation
+
+| Parameter | Description | Default Value |
+|-----------|-------------|---------------|
+| `CLK_FREQ` | Clock frequency of the system | 100000000 |
+| `BAUD_RATE` | Baud rate for UART communication | 115200 |
+| `OVERSAMPLING_FACTOR` | Number of samples per bit | 16 |
+| `CLKS_PER_SAMPLE` | Number of clock cycles per sample | ( `CLK_FREQ` / `BAUD_RATE` ) / `OVERSAMPLING_FACTOR` |
+| `DATA_BITS` | Number of data bits per character | 8 |
+
+---
+
 ## Receiver
 ![UART Receiver Finite State Machine](rx_fsm.png)
 <br>

@@ -17,9 +17,10 @@
 ---
 
 ## Protocol and Framing Format Requirements
-- The UART frame shall consist of 1 start bit (logic 0), 8 data bits (LSB first), no parity bit, and 1 stop bit (logic 1) (8N1 format).
-- The baud rate shall be configurable via a parameter based on the system clock frequency.
-- The receiver shall oversample the incoming rx line at 16x the target baud rate to accurately detect the start bit and sample data bits near their midpoint.
+- The UART frame shall consist of 1 start bit (logic 0), a default of 8 data bits (LSB first), no parity bit, and 1 stop bit (logic 1) (8N1 format).
+- The data bits shall be configurable via a parameter.
+- The baud rate shall be configurable via a parameter based on the baud rate.
+- The receiver shall oversample the incoming rx line as a configurable parameter at 16x the target baud rate by default to accurately detect the start bit and sample data bits near their midpoint.
 - The reciever shall use majority voting to determine the logic level of each bit.
 - The majority voting will be takken from sample 7, 8 and 9 of each bit period.
 
