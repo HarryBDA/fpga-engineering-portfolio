@@ -40,6 +40,8 @@ The UART receiver is controlled by a Finite State Machine (FSM) consisting of fo
 
 4. STOP_BIT: The reciever checks whether the stop bit is valid. If the stop bit is invalid the receiver asserts an error signal to indicate that the UART frame was not recieved correctly. If the stop bit is valid the reciever checks whether the previous byte has been acknowledged. If the byte has not been acknowledged, an overrun signal is produced to indicate the previous bit is not yet acknowledged.
 
+---
+
 ## Transmitter
 ![UART Transmitter Finite State Machine](tx_fsm.png)
 <br>
